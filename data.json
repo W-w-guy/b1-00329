@@ -1,0 +1,196 @@
+{
+ "shop": "巷口烧烤（夜市店）",
+ "currency": "CNY",
+ "categories": [
+  "羊肉串",
+  "海鲜烤",
+  "蔬菜烤",
+  "主食",
+  "饮品"
+ ],
+ "slot_label": "取餐时段",
+ "slots": [
+  "17:30-18:00",
+  "18:00-18:30",
+  "18:30-19:00",
+  "19:00-19:30",
+  "19:30-20:00",
+  "20:00-20:30",
+  "20:30-21:00",
+  "21:00-21:30"
+ ],
+ "dishes": [
+  {
+   "code": "KB-101",
+   "name": "原味羊肉串",
+   "category": "羊肉串",
+   "price_fen": 400,
+   "sold_out": false
+  },
+  {
+   "code": "KB-102",
+   "name": "孜然羊肉串",
+   "category": "羊肉串",
+   "price_fen": 400,
+   "sold_out": false
+  },
+  {
+   "code": "KB-103",
+   "name": "烤羊排",
+   "category": "羊肉串",
+   "price_fen": 2800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-104",
+   "name": "鸡肉串",
+   "category": "羊肉串",
+   "price_fen": 300,
+   "sold_out": false
+  },
+  {
+   "code": "KB-105",
+   "name": "烤鸡翅",
+   "category": "羊肉串",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-106",
+   "name": "烤鱿鱼",
+   "category": "海鲜烤",
+   "price_fen": 1200,
+   "sold_out": true
+  },
+  {
+   "code": "KB-107",
+   "name": "烤虾",
+   "category": "海鲜烤",
+   "price_fen": 900,
+   "sold_out": false
+  },
+  {
+   "code": "KB-108",
+   "name": "烤生蚝",
+   "category": "海鲜烤",
+   "price_fen": 1000,
+   "sold_out": false
+  },
+  {
+   "code": "KB-109",
+   "name": "烤带鱼",
+   "category": "海鲜烤",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-110",
+   "name": "烤扇贝",
+   "category": "海鲜烤",
+   "price_fen": 900,
+   "sold_out": true
+  },
+  {
+   "code": "KB-111",
+   "name": "烤茄子",
+   "category": "蔬菜烤",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "KB-112",
+   "name": "烤玉米",
+   "category": "蔬菜烤",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-113",
+   "name": "烤韭菜",
+   "category": "蔬菜烤",
+   "price_fen": 600,
+   "sold_out": false
+  },
+  {
+   "code": "KB-114",
+   "name": "烤金针菇",
+   "category": "蔬菜烤",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-115",
+   "name": "烤土豆片",
+   "category": "蔬菜烤",
+   "price_fen": 500,
+   "sold_out": false
+  },
+  {
+   "code": "KB-116",
+   "name": "烤馒头片",
+   "category": "主食",
+   "price_fen": 400,
+   "sold_out": false
+  },
+  {
+   "code": "KB-117",
+   "name": "炒面",
+   "category": "主食",
+   "price_fen": 1500,
+   "sold_out": false
+  },
+  {
+   "code": "KB-118",
+   "name": "烤冷面",
+   "category": "主食",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "KB-119",
+   "name": "蛋炒饭",
+   "category": "主食",
+   "price_fen": 1400,
+   "sold_out": false
+  },
+  {
+   "code": "KB-120",
+   "name": "烤年糕",
+   "category": "主食",
+   "price_fen": 600,
+   "sold_out": false
+  },
+  {
+   "code": "KB-121",
+   "name": "冰镇啤酒",
+   "category": "饮品",
+   "price_fen": 800,
+   "sold_out": false
+  },
+  {
+   "code": "KB-122",
+   "name": "大麦茶",
+   "category": "饮品",
+   "price_fen": 500,
+   "sold_out": false
+  },
+  {
+   "code": "KB-123",
+   "name": "酸梅汤",
+   "category": "饮品",
+   "price_fen": 600,
+   "sold_out": false
+  },
+  {
+   "code": "KB-124",
+   "name": "可乐",
+   "category": "饮品",
+   "price_fen": 500,
+   "sold_out": true
+  }
+ ],
+ "full_reduction": {
+  "threshold_fen": 6000,
+  "cut_fen": 900
+ }
+}

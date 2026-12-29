@@ -1,0 +1,8 @@
+[CAUGHT ] M01 分类筛选失效 -> V11 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V11 F01 分类筛选 卡片数 = 该类在 data.json 的条数 | cat=羊肉串 -> 24 张(期望 5) ; 全部 -> 24 张
+[CAUGHT ] M02 售罄不禁点 -> V14 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V14 F04 售罄禁用 按钮 disabled 且文本 已售罄 | soldout=[]
+[CAUGHT ] M03 加购不累加 -> V15 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V15 F05 同一道菜加两次 数量 ×2 且小计 = 2×单价 | qty='×1' subtotal=400 (期望 800)
+[CAUGHT ] M04 满减不看阈值 -> V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F07 满减：小计达到阈值才减 | 达阈值 subtotal=8400 discount=900 payable=7500 | 未达 subtotal=300 discount=900 payable=-6
+[CAUGHT ] M05 订单号恒为 0001 -> V21 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V21 F11 订单记录追加且序号递增到 -0002 | orders=['ORD-20260302-0001', 'ORD-20260302-0001'] cart_items=0
+[CAUGHT ] M06 搜索过滤失效 -> V13 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V13 F03 回车才搜索 输入不触发 回车才筛 | kw=原味 输入后=24(未变) 回车后=24(期望 1) 清空后=24
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0

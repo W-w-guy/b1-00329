@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巷口烧烤（夜市店） · 在线点餐</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main">跳到正文</a>
+<header class="hdr">
+  <span class="brand" id="brand">巷口烧烤（夜市店）</span>
+  <nav aria-label="main">
+    <a id="navMenu" href="#menu">菜单</a>
+    <a id="navCart" href="#cartBox">购物车</a>
+    <a id="navOrders" href="#orders">订单</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="menu">
+    <h1 id="shopName">巷口烧烤（夜市店）</h1>
+    <p id="slogan">炭火现烤 · 秘制撒料 · 外带自取</p>
+    <div id="cats" role="tablist"></div>
+    <div class="searchbar">
+      <label for="q">搜索菜品</label>
+      <input id="q" type="search" autocomplete="off">
+    </div>
+    <p id="dishCount" aria-live="polite"></p>
+    <div id="dishList" class="dish-grid"></div>
+    <p id="empty" hidden>没有匹配的菜品，请换个关键词。</p>
+  </section>
+  <section id="cartBox">
+    <h2>购物车</h2>
+    <ul id="cartList"></ul>
+    <p id="subtotal" data-fen="0"></p>
+    <p id="discount" data-fen="0"></p>
+    <p id="payable" data-fen="0"></p>
+    <div class="fld"><label for="slotSel">取餐时段</label><select id="slotSel"></select></div>
+    <p id="cartErr" role="alert" aria-live="assertive"></p>
+    <button id="submitBtn" type="button" disabled>提交订单</button>
+    <p id="orderReceipt" hidden></p>
+  </section>
+  <section id="orders">
+    <h2>我的订单</h2>
+    <ul id="orderList"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
