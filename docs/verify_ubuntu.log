@@ -1,0 +1,37 @@
+[PASS] [AC1] V01 brief.md 存在且 ≥800 字 且含 R1-R3 与全部功能点 | brief.md=1454 字 feats=12/12
+[PASS] [AC1] V02 data.json 结构完整（dining） | dishes=24 categories=5 slots=8 sold_out=3 fields=category,code,name,price_fen,sold_out
+[PASS] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=24 first=Q-01 last=Q-24
+[PASS] [AC1] V04 参考成品文件存在且非空 | index.html=1737B styles.css=2043B app.js=6507B
+[PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_menu.png=28514B wf_cart.png=30048B wf_orders.png=23437B
+[PASS] [AC1] V35 被校验的文本文件全部纯 LF（无 CRLF） | 含 CRLF 文件数=0 []
+PARTS 4/4 brief.md=1454字节 data.json=24道菜 index.html=1737B rubric.md=24条
+[PASS] [AC2] V06 全新目录 http=200 并渲染出 24 张菜品卡 | http=200 cards=24 fresh_dir=yes
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:37611'] external=0
+[PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
+[PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=167
+[PASS] [AC2] V11 F01 分类筛选 卡片数 = 该类在 data.json 的条数 | cat=羊肉串 -> 5 张(期望 5) ; 全部 -> 24 张
+[PASS] [AC2] V12 F02 菜品名称与价格逐个 = data.json | matched=24 of 24
+[PASS] [AC2] V13 F03 回车才搜索 输入不触发 回车才筛 | kw=原味 输入后=24(未变) 回车后=1(期望 1) 清空后=24
+[PASS] [AC2] V14 F04 售罄禁用 按钮 disabled 且文本 已售罄 | soldout=['KB-106', 'KB-110', 'KB-124']
+[PASS] [AC2] V15 F05 同一道菜加两次 数量 ×2 且小计 = 2×单价 | qty='×2' subtotal=800 (期望 800)
+[PASS] [AC2] V16 F06 减号把数量减回 1 | qty='×1' subtotal=400 (期望 400)
+[PASS] [AC2] V17 F07 满减：小计达到阈值才减 | 达阈值 subtotal=8400 discount=900 payable=7500 | 未达 subtotal=300 discount=0 payable=300
+[PASS] [AC2] V18 F08 下拉选项 = data.json 的 slots | options=8 期望=8 first='17:30-18:00'
+[PASS] [AC2] V19 F09 空购物车提交按钮 disabled | submitBtn.disabled=True
+[PASS] [AC2] V20 F10 未选取餐时段被拒；选后提交给订单号 ORD-20260302-0001 | cartErr='请先选择取餐时段' 无单时订单数=0 receipt='已下单：ORD-20260302-0001' 之后订单数=1
+[PASS] [AC2] V21 F11 订单记录追加且序号递增到 -0002 | orders=['ORD-20260302-0001', 'ORD-20260302-0002'] cart_items=0
+[PASS] [AC3] V22 rubric 24 行 × 5 列可解析 | rows=24 cols=[5]
+[PASS] [AC3] V23 类型分布 视觉6/功能12/定量6 | 分布={'视觉': 6, '功能': 12, '定量': 6}
+[PASS] [AC3] V24 阈值列全部非空 | 阈值空=0 条 []
+[PASS] [AC3] V25 是否列只有 是 或 否 | 异常=0 条 []
+[PASS] [AC3] V26 阈值列每条含数字 | 无数字=0 条 []
+[PASS] [AC3] V27 另一段正则独立重数与解析一致 | 正则 视觉=6 功能=12 定量=6 合计=24
+[PASS] [AC3] V28 判定方法列全部非空 | 判定方法空=0 条 []
+[PASS] [AC4] V29 SOURCES.md 列全 4 个素材 | 缺失=[]
+[PASS] [AC4] V30 每条素材含 训练 与 改写 | 素材行数=4 均含训练+改写
+[PASS] [AC4] V31 sha256 与盘上文件逐位一致 | 不一致=[]
+[PASS] [AC4] V32 无外链/第三方素材 | 链接=2（其中本机 2 不计）外部=0 []
+[PASS] [AC5] V33 metadata 场景/题型/题号/24条 | code=00329 scene=餐饮点餐 type=Visual Coding 网站开发 rubric_count=24
+[PASS] [AC5] V34 与相邻单选题选题词交集=0 | keywords=3 个 交集={}
+SUMMARY 35/35 PASS | FAIL 0 | SKIP 0（未真跑，不计入通过）
